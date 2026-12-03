@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -3.5 48 48">
+  <mask id="door">
+    <rect x="0" y="-3.5" width="48" height="48" fill="#fff" />
+    <path d="M21 37v-6a3 3 0 0 1 6 0v6z" fill="#000" />
+  </mask>
+  <g fill="#B7A771" mask="url(#door)">
+    <path d="M24 3.5c.6 0 1 .4 1 1v3.2c6.2 1.4 11 6.2 11 13.3H12c0-7.1 4.8-11.9 11-13.3V4.5c0-.6.4-1 1-1z" />
+    <rect x="10" y="22.5" width="28" height="14.5" />
+    <rect x="3.5" y="13" width="4.5" height="24" />
+    <path d="M5.75 5.5 8.6 12H2.9z" />
+    <rect x="40" y="13" width="4.5" height="24" />
+    <path d="M42.25 5.5 45.1 12h-5.7z" />
+    <rect x="1" y="37.5" width="46" height="3" rx="1" />
+  </g>
+</svg>
